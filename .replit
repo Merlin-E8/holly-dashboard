@@ -1,0 +1,10 @@
+run = "node dist/index.cjs"
+entrypoint = "dist/index.cjs"
+
+[env]
+NODE_ENV = "production"
+PORT = "3000"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
